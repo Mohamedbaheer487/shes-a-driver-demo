@@ -1,0 +1,45 @@
+/* She's a driver - clean white, confident pink, charcoal; rounded and friendly */
+:root{--scheme:light;--bg:#fff7fa;--bg2:#fdeaf2;--card:#fff;--line:rgba(42,34,48,.1);--line2:rgba(232,62,140,.35);--tx:#2a2230;--tx2:#463b4d;--mut:#7d7083;--acc:#e83e8c;--acc2:#d02a77;--accTx:#fff;--btn:#e83e8c;--in:#fff;--glow:rgba(232,62,140,.1);--disp:'Sora',sans-serif;--dispAr:'Tajawal',var(--ar);--dispW:800;--r:24px;--rb:999px}
+html[lang=en] h1,html[lang=en] h2{font-weight:800;letter-spacing:-.04em}
+em{color:var(--acc)}
+.brand b{font-family:var(--disp);font-weight:800;letter-spacing:-.02em}
+.reel{border-radius:28px;border:0;box-shadow:0 30px 60px -30px rgba(232,62,140,.5)}
+.reel.r2{border:4px solid var(--acc)}
+.reel figcaption{background:rgba(232,62,140,.85)}
+.marquee{background:#2a2230;border:0}.mq div{color:#fff;font-family:var(--disp);font-weight:700;font-size:20px}.mq i{color:var(--acc)}
+.marquee:after{content:"";display:block;height:6px;background:repeating-linear-gradient(90deg,#fff 0 26px,transparent 26px 52px),#2a2230}
+.sv-panel,.why-c,.rv,.vcard,.book,.done{background:#fff;box-shadow:0 20px 50px -36px rgba(42,34,48,.4);border-color:transparent}
+.why-c .n{background:var(--acc);color:#fff;border-radius:999px;padding:4px 12px;font-size:14px}
+.stars{color:var(--acc)}
+.foot{background:#2a2230;color:#f3e6ee}.foot .brand small,.foot .call{color:#ff8cc0}.demo{color:#9e8ea6}
+/* road map */
+.rm{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:start}
+.rm-left{background:#fff;border-radius:28px;padding:24px;box-shadow:0 20px 50px -36px rgba(42,34,48,.4)}
+.rm-start{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.rm-start button{padding:12px;border-radius:16px;border:1px solid var(--line2);font-weight:700;font-size:14px;transition:.2s}
+.rm-start button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.rm-mapw{position:relative;padding-inline-start:64px}
+.rm-mapw:before{content:"";position:absolute;inset:6px auto 6px 22px;width:16px;border-radius:16px;background:#2a2230}
+.rm-mapw:after{content:"";position:absolute;inset:14px auto 14px 29px;width:2px;background:repeating-linear-gradient(180deg,#fff 0 10px,transparent 10px 20px)}
+html[dir=rtl] .rm-mapw:before{inset:6px 22px 6px auto}html[dir=rtl] .rm-mapw:after{inset:14px 29px 14px auto}
+.rm-car{position:absolute;inset-inline-start:10px;top:calc(var(--p,0) * (100% - 44px) + 8px);transform:rotate(90deg);transition:top .6s cubic-bezier(.4,1.4,.6,1);z-index:2;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.rm-road{list-style:none;display:grid;gap:10px}
+.rm-road li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center;padding:10px 12px;border-radius:16px;background:var(--bg);transition:.3s}
+.rm-road .pin{width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid var(--acc);color:var(--acc);display:grid;place-items:center;font-weight:800}
+.rm-road b{display:block}.rm-road small{color:var(--mut);font-size:13px}
+.rm-road em{display:inline-block;margin-top:4px;background:var(--acc);color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-style:normal;font-weight:700}
+.rm-road li.skip{opacity:.5}.rm-road li.skip .pin{background:#2a2230;border-color:#2a2230;color:#fff}
+.rm-road li.here{background:#fdeaf2;box-shadow:inset 0 0 0 2px var(--acc)}
+.rm-road li:last-child .pin{background:var(--acc);color:#fff}
+.rm-n{display:flex;align-items:baseline;gap:10px;margin-top:16px}.rm-n b{font:800 34px var(--disp);color:var(--acc)}.rm-n span{color:var(--tx2);font-weight:600}
+.rm-note{font-size:13px}
+.rm-book{position:sticky;top:90px;background:#2a2230;color:#fff;border-radius:28px;padding:24px;display:grid;gap:12px}
+.rm-book label span{color:#d9cbe0}
+.rm-tg{display:grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.08);border-radius:999px;padding:4px}
+.rm-tg button{padding:10px;border-radius:999px;font-weight:700;color:#d9cbe0}.rm-tg button.on{background:var(--acc);color:#fff}
+.rm-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rm-book input,.rm-book select{background:#fff;color:#2a2230}
+.rm-ok{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#ff9ccb}.rm-ok .btn.ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.feat input,.feat select,.feat label{min-width:0}
+@media (max-width:900px){.rm{grid-template-columns:1fr}.rm-book{position:static}}
+@media (max-width:520px){.rm-start{grid-template-columns:1fr}.rm-2{grid-template-columns:1fr}.rm-left,.rm-book{padding:18px}.rm-mapw{padding-inline-start:54px}}
